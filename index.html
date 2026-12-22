@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf5ed">
+  <title>Buku Kita — Untukmu</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="art.js"></script>
+  <script defer src="book.js"></script>
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <header>
+    <a class="wordmark" href="#sampul" aria-label="Buku Kita, kembali ke sampul"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 25c-4-3-8-4-13-3V7c5-1 9 0 13 3 4-3 8-4 13-3v15c-5-1-9 0-13 3Zm0-15v15M6 5c3 0 7 1 10 4 3-3 7-4 10-4"/></svg></span><span class="brand-star">✧</span></a>
+    <audio id="music" src="Musik/purple.mp3" loop preload="auto"></audio>
+    <button class="sound" id="sound" aria-label="Musik latar" aria-pressed="false" aria-controls="music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="sound-lines" d="m17 10 4 4m0-4-4 4"/></svg><span>Putar musik</span></button>
+  </header>
+  <main>
+    <section class="hero" id="cover" aria-labelledby="cover-title">
+      <div class="book-stage">
+        <span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✧</span><span class="spark s3" aria-hidden="true">✧</span>
+        <button class="hardback" id="cover-open" aria-label="Buka sampul buku untuk membaca ucapan">
+          <span class="ribbon"></span><span class="page-edges"></span>
+          <span class="cover-face"><span class="gilt-frame"></span><span class="spine"></span>
+            <span class="cover-edition">EDISI ULANG TAHUN</span>
+            <span class="cover-name">Untukmu</span>
+            <span class="cover-sub">dengan sepenuh hati</span>
+            <canvas class="bouquet" width="640" height="540" aria-hidden="true"></canvas>
+            <span class="cover-vol"><i></i> VOL. III <i></i></span>
+          </span>
+        </button>
+        <span class="scribble" aria-hidden="true"><svg viewBox="0 0 54 28"><path d="M51 22C30 31 10 25 8 4m-5 8 5-9 9 5"/></svg> ketuk sampulnya</span>
+      </div>
+      <div class="intro">
+        <h1 id="cover-title">Buku kecil<br><em>untukmu.</em></h1>
+        <div class="ornament" aria-hidden="true"><i></i>♥<i></i></div>
+        <p>Tiga ulang tahun, banyak cerita, dan masih banyak hari yang ingin aku lewati sama kamu.</p>
+        <button class="primary" id="open">Buka bukunya <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+    <section class="reader" id="reader" aria-label="Isi buku" hidden>
+      <div class="spread" aria-describedby="turn-hint">
+        <div class="sheet">
+          <div class="leaf art-leaf" id="art-leaf"></div>
+          <div class="leaf text-leaf" id="text-leaf"></div>
+        </div>
+      </div>
+      <p class="turn-hint" id="turn-hint"></p>
+    </section>
+    <div class="floral-margin" aria-hidden="true"><canvas width="640" height="540"></canvas></div>
+  </main>
+  <footer><div class="footer-mark"><span aria-hidden="true">♡</span> </div>
+    <nav aria-label="Pilih halaman buku" id="page-nav"></nav>
+    <div class="counter" id="counter">Sampul <i></i> 00 / 04</div>
+  </footer>
+</body>
+</html>
